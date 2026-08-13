@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^powershell -ExecutionPolicy Bypass -Command \"cd 'c:\\\\Users\\\\Administrator\\\\Desktop\\\\app\\\\quiz-app\\\\quiz-app'; npx tsc --noEmit\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
